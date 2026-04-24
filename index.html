@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>It'z Mantra Dance Academy</title>
+    <link rel="shortcut icon" type="image/png" href="assets/images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="home">
+        <div class="nav-brand">
+            <img src="assets/images/logo.png" alt="It'z Mantra Dance Academy Logo">
+            <span>It'z Mantra Dance Academy</span>
+        </div>
+        <button class="nav-toggle" onclick="this.classList.toggle('open'); document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+        <ul class="nav-links">
+            <li><a href="#home" onclick="document.querySelector('.nav-links').classList.remove('open'); document.querySelector('.nav-toggle').classList.remove('open')">Home</a></li>
+            <li><a href="#about" onclick="document.querySelector('.nav-links').classList.remove('open'); document.querySelector('.nav-toggle').classList.remove('open')">About</a></li>
+            <li><a href="#provide" onclick="document.querySelector('.nav-links').classList.remove('open'); document.querySelector('.nav-toggle').classList.remove('open')">Pricing</a></li>
+            <li><a href="#signup" onclick="document.querySelector('.nav-links').classList.remove('open'); document.querySelector('.nav-toggle').classList.remove('open')">Sign Up</a></li>
+            <li><a href="#contact" class="nav-cta" onclick="document.querySelector('.nav-links').classList.remove('open'); document.querySelector('.nav-toggle').classList.remove('open')">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-sub">Welcome to</p>
+            <h1 class="hero-title">It'z Mantra<br>Dance Academy</h1>
+            <p class="hero-desc">Experience the beauty of Indian classical dance.<br>Join us and explore the art of movement and expression.</p>
+            <a href="#signup" class="btn-primary">Register Now</a>
+        </div>
+    </section>
+
+    <!-- Dance Tour -->
+    <section class="dance-tour" id="about">
+        <div class="section-header">
+            <p class="section-label">Explore</p>
+            <h2>Dance Tour</h2>
+            <p class="section-desc">Discover the rich tradition of Indian classical dance forms.<br>Each style tells a unique story through movement and expression.</p>
+        </div>
+        <div class="dance-cards">
+            <div class="dance-card">
+                <img src="assets/images/dance/bharatanatyam.jpg" alt="Bharatanatyam">
+                <div class="dance-card-info">
+                    <h3>Bharatanatyam</h3>
+                    <p>One of the oldest classical dance forms originating from Tamil Nadu.</p>
+                </div>
+            </div>
+            <div class="dance-card">
+                <img src="assets/images/dance/kathak.jpg" alt="Kathak">
+                <div class="dance-card-info">
+                    <h3>Kathak</h3>
+                    <p>A graceful North Indian dance form known for its expressive storytelling.</p>
+                </div>
+            </div>
+            <div class="dance-card">
+                <img src="assets/images/dance/kuchipudi.jpg" alt="Kuchipudi">
+                <div class="dance-card-info">
+                    <h3>Kuchipudi</h3>
+                    <p>A vibrant classical dance from Andhra Pradesh with dramatic flair.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="provide">
+        <div class="pricing-bg"></div>
+        <div class="section-header light">
+            <p class="section-label">Plans</p>
+            <h2>Pricing</h2>
+            <p class="section-desc">Choose a plan that suits you best.<br>Flexible options for every dancer.</p>
+        </div>
+        <div class="pricing-cards">
+            <div class="pricing-card">
+                <div class="trophy">🥉</div>
+                <h3>Bronze</h3>
+                <p class="price">₹999<span>/month</span></p>
+                <ul>
+                    <li>2 Classes per week</li>
+                    <li>Basic training</li>
+                    <li>Group sessions</li>
+                </ul>
+                <a href="#signup" class="btn-outline">Get Started</a>
+            </div>
+            <div class="pricing-card featured">
+                <div class="badge">Most Popular</div>
+                <div class="trophy">🥈</div>
+                <h3>Silver</h3>
+                <p class="price">₹1,799<span>/month</span></p>
+                <ul>
+                    <li>4 Classes per week</li>
+                    <li>Intermediate training</li>
+                    <li>Group + 1 personal session</li>
+                </ul>
+                <a href="#signup" class="btn-primary">Get Started</a>
+            </div>
+            <div class="pricing-card">
+                <div class="trophy">🥇</div>
+                <h3>Gold</h3>
+                <p class="price">₹2,999<span>/month</span></p>
+                <ul>
+                    <li>Unlimited classes</li>
+                    <li>Advanced training</li>
+                    <li>Personal coaching</li>
+                </ul>
+                <a href="#signup" class="btn-outline">Get Started</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats">
+        <div class="section-header">
+            <p class="section-label">Numbers</p>
+            <h2>Our Statistics</h2>
+            <p class="section-desc">Numbers that reflect our growing community.<br>Join thousands of passionate dancers worldwide.</p>
+        </div>
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3>1,200+</h3>
+                <p>Clubs</p>
+            </div>
+            <div class="stat-item">
+                <h3>2,000+</h3>
+                <p>Active Members</p>
+            </div>
+            <div class="stat-item">
+                <h3>1,000+</h3>
+                <p>Community</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="quote-section">
+        <div class="quote-overlay"></div>
+        <div class="quote-content">
+            <span class="quote-mark">"</span>
+            <p>Dance is the hidden language of the soul.<br>The more you dance, the better you get.</p>
+            <h4>— Herbert Simon</h4>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="signup">
+        <div class="contact-wrapper">
+            <div class="contact-form-box">
+                <div class="section-header left">
+                    <p class="section-label">Get In Touch</p>
+                    <h2>Contact Us</h2>
+                </div>
+                <form class="form1" onsubmit="alert('Submitted Successfully! We will contact you soon.'); return false;">
+                    <input type="text" name="name" placeholder="Full Name *" required>
+                    <input type="email" name="email" placeholder="Email Address *" required>
+                    <textarea name="message" placeholder="Your Message" rows="5"></textarea>
+                    <button type="submit" class="btn-primary full-width">Send Message</button>
+                </form>
+            </div>
+            <div class="contact-map" id="contact">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3719.231703191594!2d72.83286067526191!3d21.222658680475607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04fb4c2e3323d%3A0x79b030457c73a067!2sPremium%20IT%20Park!5e0!3m2!1sen!2sin!4v1708759689669!5m2!1sen!2sin"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="assets/images/logo.png" alt="Logo">
+                <span>It'z Mantra Dance Academy</span>
+                <p>Bringing the art of Indian classical dance to every soul.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#provide">Pricing</a></li>
+                    <li><a href="#signup">Sign Up</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Address</h4>
+                <p>B-760, Premium IT Park, Kumbhar Faliya,<br>Behind Dholakiya Garden, Katargam,<br>Surat, Gujarat — 395004</p>
+                <p class="footer-phone">📞 +91 90336 85001</p>
+                <p class="footer-phone">📞 +91 94262 87454</p>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/premiumitpark/" target="_blank">
+                        <img src="assets/icons/instagram.png" alt="Instagram">
+                    </a>
+                    <a href="https://www.facebook.com/people/Mantra%20Riziya/100041885491098/" target="_blank">
+                        <img src="assets/icons/facebook.png" alt="Facebook">
+                    </a>
+                    <a href="https://www.snapchat.com/add/mantra_4281" target="_blank">
+                        <img src="assets/icons/snapchat.png" alt="Snapchat">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2024 <a href="#home">It'z Mantra Dance Academy</a>. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
